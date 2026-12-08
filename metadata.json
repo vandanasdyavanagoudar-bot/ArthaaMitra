@@ -1,0 +1,6 @@
+{
+  "name": "ArthaMitra – Financial Literacy Awareness Platform",
+  "description": "Bilingual (Kannada & English) financial literacy platform for students, rural communities, and the general public in India covering savings, banking, budgeting, calculators, government schemes, quizzes, and UPI safety.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
